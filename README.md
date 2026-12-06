@@ -1,5 +1,5 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE:2-11-2026
 
 ## AIM:
 To create a 3D model from given orthographic projection.
@@ -11,36 +11,29 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+## PROCEDURE
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+1. Open Autodesk Fusion 360 and create a new design. Save the file with a suitable name.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+2. Start a 2D sketch. Select a suitable plane, such as the XY plane, and choose Create Sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+3. Draw the base profile. Use the Line, Rectangle, and Circle tools to sketch the rounded base and the two mounting holes. Add dimensions to position and size the shapes accurately.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+4. Extrude the base. Finish the sketch, select the base profile, and use Solid → Create → Extrude. Enter the required base thickness.
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+5. Build the upright and top features. Create sketches on the appropriate faces for the central support, upper platform, slanted brace, and circular collar. Use Extrude to give each feature its required height or thickness. Set the operation to Join where needed so the features connect into one model.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
-
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
+6. Finish and save the model. Check that the mounting holes and collar opening are clear. Inspect the model from several angles, confirm the dimensions, and save your design.
+## SKETCHES
+<img width="797" height="692" alt="Screenshot 2026-11-30 200630" src="https://github.com/user-attachments/assets/5cd846a6-82ac-4ad6-9d4d-caff96c0d078" />
+<img width="632" height="540" alt="Screenshot 2026-11-30 200702" src="https://github.com/user-attachments/assets/5db55dce-161d-44fe-a2ab-35cb0d0df717" />
+<img width="965" height="587" alt="image" src="https://github.com/user-attachments/assets/3094ae9b-0912-41c1-ab1c-c1aa401ab063" />
 
 ## OUTPUT:
+<img width="1046" height="777" alt="Screenshot 2026-11-30 200839" src="https://github.com/user-attachments/assets/21a78d33-0c9a-488d-a7b4-6ca77cb49b24" />
+
+<img width="1080" height="762" alt="image" src="https://github.com/user-attachments/assets/0db8a01e-fa7d-473c-a9eb-ac03e0a5045a" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
+
